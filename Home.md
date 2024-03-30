@@ -1,1 +1,1 @@
-Welcome to the Half-Auto-OBJECTION- wiki!
+任选一个标签，开始查看使用指南。
